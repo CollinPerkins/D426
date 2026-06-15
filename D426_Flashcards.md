@@ -23,9 +23,9 @@
 
 | # | Q | A |
 |---|---|---|
-| 9 | What are three synonyms for Table? | File, Relation |
-| 10 | What are three synonyms for Row? | Record, Tuple |
-| 11 | What are three synonyms for Column? | Field, Attribute |
+| 9 | What are three synonyms for Table? | Table, File, Relation |
+| 10 | What are three synonyms for Row? | Row, Record, Tuple |
+| 11 | What are three synonyms for Column? | Column, Field, Attribute |
 | 12 | What is a tuple? | An ordered collection of elements enclosed in parentheses — order matters |
 | 13 | What is a cell? | A single column of a single row |
 | 14 | Do rows in a table have inherent order? | No — a table is a set of rows with no inherent order |
@@ -63,7 +63,7 @@
 | 32 | What happens if you omit WHERE in a DELETE? | ALL rows in the table are deleted |
 | 33 | What does DROP TABLE do? | Deletes the entire table and all its data |
 | 34 | What does ALTER TABLE do? | Adds, deletes, or modifies columns on an existing table |
-| 35 | What does MERGE do? | Selects data from a source table and inserts it into a target table |
+| 35 | What does MERGE do? | Selects data from a source table and inserts into a target table; optionally updates or deletes existing target rows |
 
 ---
 
